@@ -1,0 +1,4 @@
+h1 {
+    font-size: 3.815rem;
+    font-size: clamp(3.815rem, 2.4370202020202014rem + 3.626262626262627vw, 5.61rem);
+}
